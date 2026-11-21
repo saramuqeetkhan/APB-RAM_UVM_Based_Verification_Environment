@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_tb_sv " />
+            <top_module name="glbl" />
+            <top_module name="std" />
+            <top_module name="tb" />
+            <top_module name="uvm_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="6,196.457 ns"></ZoomEndTime>
+      <Cursor1Time time="370.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="232"></NameColumnWidth>
+      <ValueColumnWidth column_width="101"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wvobject fp_name="/tb/dut/pclk" type="logic">
+      <obj_property name="ElementShortName">pclk</obj_property>
+      <obj_property name="ObjectShortName">pclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/prst" type="logic">
+      <obj_property name="ElementShortName">prst</obj_property>
+      <obj_property name="ObjectShortName">prst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/psel" type="logic">
+      <obj_property name="ElementShortName">psel</obj_property>
+      <obj_property name="ObjectShortName">psel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/penable" type="logic">
+      <obj_property name="ElementShortName">penable</obj_property>
+      <obj_property name="ObjectShortName">penable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/pready" type="logic">
+      <obj_property name="ElementShortName">pready</obj_property>
+      <obj_property name="ObjectShortName">pready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/pslv" type="logic">
+      <obj_property name="ElementShortName">pslv</obj_property>
+      <obj_property name="ObjectShortName">pslv</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/pwrite" type="logic">
+      <obj_property name="ElementShortName">pwrite</obj_property>
+      <obj_property name="ObjectShortName">pwrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/paddress" type="array">
+      <obj_property name="ElementShortName">paddress[31:0]</obj_property>
+      <obj_property name="ObjectShortName">paddress[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/pwrite_data" type="array">
+      <obj_property name="ElementShortName">pwrite_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pwrite_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/pread_data" type="array">
+      <obj_property name="ElementShortName">pread_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pread_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/state" type="array">
+      <obj_property name="ElementShortName">state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">state[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/mem" type="array">
+      <obj_property name="ElementShortName">mem[0:31][31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem[0:31][31:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+</wave_config>
